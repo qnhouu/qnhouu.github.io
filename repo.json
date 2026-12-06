@@ -1,0 +1,8 @@
+{
+  "name": "Qnhouu - Extension",
+  "description": "https://t.me/qnhouu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://qnhouu.github.io/plugins.json"
+  ]
+}

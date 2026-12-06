@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qnhouu Extension – Cloudstream</title>
+<style>
+:root{--bg:#f4f6fa;--ink:#16203a;--muted:#5a6580;--line:#d5dbe8;--accent:#2457d6;--accent-ink:#fff;--box:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1623;--ink:#e7ecf6;--muted:#97a3bd;--line:#26314a;--accent:#7fa2ff;--accent-ink:#0f1623;--box:#162036;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:2.25rem;line-height:1.15;margin:0 0 .4rem;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 2rem}
+h2{font-size:1.1rem;margin:2.5rem 0 .75rem}
+.url{display:flex;gap:.5rem;align-items:stretch;background:var(--box);border:1.5px solid var(--accent);border-radius:10px;padding:.4rem}
+.url code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;padding:.45rem .6rem;font:.95rem ui-monospace,Menlo,Consolas,monospace}
+button{font:inherit;font-weight:600;border:0;border-radius:7px;padding:.45rem 1rem;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol{padding-left:1.25rem;margin:0}
+ol li{margin:.35rem 0}
+#plugins{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+#plugins li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.name{font-weight:600}
+.ver{color:var(--muted);font-size:.85rem;margin-left:.5rem}
+.desc{color:var(--muted);font-size:.95rem;margin:.1rem 0 0}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}
+footer p{margin:.2rem 0}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Qnhouu Extension</h1>
+  <p class="sub">Kho extension tiếng Việt cho Cloudstream</p>
+
+  <h2>Repo URL</h2>
+  <div class="url">
+    <code id="repo"></code>
+    <button id="copy" type="button">Copy</button>
+  </div>
+
+  <h2>Cách thêm vào Cloudstream</h2>
+  <ol>
+    <li>Mở <b>Cloudstream</b> → <b>Settings</b> → <b>Extensions</b></li>
+    <li>Bấm <b>Add repository</b></li>
+    <li>Dán URL ở trên rồi bấm <b>Add</b></li>
+    <li>Quay lại tab Extensions, cài các plugin trong <b>Qnhouu - Extension</b></li>
+  </ol>
+
+  <h2>Plugin trong repo</h2>
+  <ul id="plugins"><li>Đang tải…</li></ul>
+
+  <footer>
+    <p>Cập nhật lần cuối: <span id="upd">—</span></p>
+    <p><a href="https://t.me/qnhouu">t.me/qnhouu</a></p>
+  </footer>
+</main>
+<script>
+const REPO_URL = "https://qnhouu.github.io/repo.json";
+const repoEl = document.getElementById("repo");
+repoEl.textContent = REPO_URL;
+
+const btn = document.getElementById("copy");
+btn.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(REPO_URL);
+    btn.textContent = "Đã copy";
+  } catch (e) {
+    const range = document.createRange();
+    range.selectNodeContents(repoEl);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    btn.textContent = "Hãy copy thủ công";
+  }
+  setTimeout(() => { btn.textContent = "Copy"; }, 2000);
+});
+
+const list = document.getElementById("plugins");
+fetch("plugins.json")
+  .then(r => {
+    if (!r.ok) throw new Error("http " + r.status);
+    const lm = r.headers.get("last-modified");
+    if (lm) {
+      const d = new Date(lm);
+      if (!isNaN(d)) document.getElementById("upd").textContent = d.toLocaleDateString("vi-VN");
+    }
+    return r.json();
+  })
+  .then(items => {
+    list.textContent = "";
+    items.forEach(p => {
+      const li = document.createElement("li");
+      const name = document.createElement("span");
+      name.className = "name";
+      name.textContent = p.name;
+      const ver = document.createElement("span");
+      ver.className = "ver";
+      ver.textContent = "v" + p.version;
+      const desc = document.createElement("p");
+      desc.className = "desc";
+      desc.textContent = p.description || "";
+      li.append(name, ver, desc);
+      list.appendChild(li);
+    });
+  })
+  .catch(() => {
+    list.textContent = "";
+    const li = document.createElement("li");
+    li.textContent = "Không tải được danh sách plugin. Hãy tải lại trang để thử lại.";
+    list.appendChild(li);
+  });
+</script>
+</body>
+</html>
