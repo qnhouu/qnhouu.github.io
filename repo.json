@@ -3,6 +3,6 @@
   "description": "Chúc Các Bạn Xem Phim Vui Vẻ",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://github.com/qnhouu/qnhouu.github.io/blob/main/plugins.json"
+    "https://qnhouu.github.io/plugins.json"
   ]
 }
