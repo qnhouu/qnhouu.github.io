@@ -1,0 +1,1583 @@
+[
+  {
+    "internalName": "1DPI",
+    "name": "1DPI",
+    "description": "Né chặn DPI của nhà mạng (ByeDPI) — bật khi phim không load được",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/1DPI.cs3",
+    "fileSize": 252626,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "fileHash": "sha256-6e3259807b8afadc70194e9c2ad429065b6c9ebcb14a6cda09b46c22fe5a70d1"
+  },
+  {
+    "internalName": "1Sync",
+    "name": "1Sync",
+    "description": "Đồng bộ cài đặt và lịch sử xem giữa các thiết bị",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/1Sync.cs3",
+    "fileSize": 107314,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "fileHash": "sha256-9d5d4626e8a19fc5be6e8723aa03998c8f2d5f9d53315604ef263afb29ecdc74"
+  },
+  {
+    "internalName": "AllMovieLandProvider",
+    "name": "AllMovieLandProvider",
+    "description": "Tìm phim và series qua TMDB để xem",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/AllMovieLandProvider.cs3",
+    "fileSize": 144048,
+    "version": 27,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-d69315b673d3bf6f478f41abb2b80aa21a90f0248f71563922c8e2e4def39da0"
+  },
+  {
+    "internalName": "AllShorts",
+    "name": "AllShorts",
+    "description": "Xem phim từ nguồn AllShorts",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/AllShorts.cs3",
+    "fileSize": 132730,
+    "version": 16,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=allshorts.net&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-a5588f09dbd594cd18ab12454b2fe6078de85db0e4b2d48b81d810fcf0ff4db4"
+  },
+  {
+    "internalName": "Anikoto",
+    "name": "Anikoto",
+    "description": "Xem anime từ nguồn Anikoto",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Anikoto.cs3",
+    "fileSize": 73395,
+    "version": 13,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anikototv.to&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie"
+    ],
+    "fileHash": "sha256-7fe04fc62da03ec49e056d568e17f8cab1e412728de5090c7b5670e71ce1e816"
+  },
+  {
+    "internalName": "Anime47",
+    "name": "Anime47",
+    "description": "Xem anime từ nguồn Anime47",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Anime47.cs3",
+    "fileSize": 83505,
+    "version": 21,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime47.best&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "fileHash": "sha256-e7151ceac2084bdf0d855b9b359f6e38e7d8469895d942dfe8f859158d2f650f"
+  },
+  {
+    "internalName": "Animehay",
+    "name": "Animehay",
+    "description": "Xem anime từ nguồn Animehay",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Animehay.cs3",
+    "fileSize": 73043,
+    "version": 24,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animehay.tv&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "fileHash": "sha256-0cd2566d1a45da4c96648dc02646a23248030d3d8d8f35eabed64bdb1ec8928f"
+  },
+  {
+    "internalName": "Animet",
+    "name": "Animet",
+    "description": "Xem anime từ nguồn Animet",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Animet.cs3",
+    "fileSize": 75842,
+    "version": 19,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-23bbc54407fff5715dcf272be280799f83f6d5ba768ac07f49ccc7a4ece3be06"
+  },
+  {
+    "internalName": "Animevietsub",
+    "name": "Animevietsub",
+    "description": "Xem anime từ nguồn Animevietsub",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Animevietsub.cs3",
+    "fileSize": 138642,
+    "version": 69,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animevietsub.site&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "Movie"
+    ],
+    "fileHash": "sha256-bdfa7b7703bdf7606c03bde470c8157d92c6398362bec8a8a4053aac12e713e5"
+  },
+  {
+    "internalName": "AnimeX",
+    "name": "AnimeX",
+    "description": "Xem anime từ nguồn AnimeX",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/AnimeX.cs3",
+    "fileSize": 71882,
+    "version": 10,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animex.one&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie"
+    ],
+    "fileHash": "sha256-f9a9ff9534f303534b0e299ebfa028278af1363a3b3f97ff0235a753901638e0"
+  },
+  {
+    "internalName": "AnyShort",
+    "name": "AnyShort",
+    "description": "Xem phim từ nguồn AnyShort",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/AnyShort.cs3",
+    "fileSize": 74138,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anyshort.net&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-c9a0271053ccfbfa9756895e045a1afa4c624f016b8ac2194074641daae7a334"
+  },
+  {
+    "internalName": "ASUPNIMER",
+    "name": "ASUPNIMER",
+    "description": "Xem phim từ nguồn ASUPNIMER",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ASUPNIMER.cs3",
+    "fileSize": 78248,
+    "version": 19,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Cartoon",
+      "Movie"
+    ],
+    "fileHash": "sha256-7ab4518390d0532b958cd9a0cfc8d8f6a29eb5a9b4557ae007e48d426deaebb3"
+  },
+  {
+    "internalName": "BilibiliProvider",
+    "name": "BilibiliProvider",
+    "description": "Xem anime từ nguồn BilibiliProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/BilibiliProvider.cs3",
+    "fileSize": 47146,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=bilibili.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "fileHash": "sha256-ed23e5af7e4d353675c579e43490f3ece230d310b883324bbd576c0db8dff10b"
+  },
+  {
+    "internalName": "BluPhim",
+    "name": "BluPhim",
+    "description": "Xem phim từ nguồn BluPhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/BluPhim.cs3",
+    "fileSize": 63555,
+    "version": 11,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=bluphim.uk.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-04873dac228a1c047c1a1a34872d856d97654e14c2455d0651d56484a5404475"
+  },
+  {
+    "internalName": "CamuoiVietsub",
+    "name": "CamuoiVietsub",
+    "description": "Xem phim từ nguồn CamuoiVietsub",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/CamuoiVietsub.cs3",
+    "fileSize": 70405,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=camuoivietsub.com&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-1663dada915e9895cf928b62ac06dd0918a7f2b61b380c899c8b2a36aa2f65bd"
+  },
+  {
+    "internalName": "ChanChan",
+    "name": "ChanChan",
+    "description": "Xem phim từ nguồn ChanChan",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ChanChan.cs3",
+    "fileSize": 73997,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tramphimnganchanchan.blogspot.com&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-bbcfbab844617a9d93b59ceed202fa89539eb87e7e8b29c5bcd3381865d0c6a5"
+  },
+  {
+    "internalName": "ChanChanLuuPhim",
+    "name": "ChanChanLuuPhim",
+    "description": "Xem phim từ nguồn ChanChanLuuPhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ChanChanLuuPhim.cs3",
+    "fileSize": 74121,
+    "version": 4,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tramphimnganchanchanluuphim.blogspot.com&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-60ab96d399b787c63ae474c936bd85e28e6c4b3aae43bbc9520f7067242c7adb"
+  },
+  {
+    "internalName": "ChillPhimCity",
+    "name": "ChillPhimCity",
+    "description": "Xem phim từ nguồn ChillPhimCity",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ChillPhimCity.cs3",
+    "fileSize": 75746,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=chill.phim.city&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-da55135cec995d1b9eff2a2c9c0a3a0cca648dd691e84def8cebe73f0e019d8a"
+  },
+  {
+    "internalName": "Chophim",
+    "name": "Chophim",
+    "description": "Xem phim từ nguồn Chophim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Chophim.cs3",
+    "fileSize": 74642,
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=chophim.fit&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-ff0b882c2dcb294048735b473433605ee1d6454f54f92c55a174b2857989dde2"
+  },
+  {
+    "internalName": "CLBPhimXua",
+    "name": "CLBPhimXua",
+    "description": "Xem phim từ nguồn CLBPhimXua",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/CLBPhimXua.cs3",
+    "fileSize": 61925,
+    "version": 10,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=clbphimxua.com&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-782c9feed0dc53e6f172c17b4bf86b3e4deeea367cef56fb2a6d804b7093df5c"
+  },
+  {
+    "internalName": "CoigiDay",
+    "name": "CoigiDay",
+    "description": "Xem phim từ nguồn CoigiDay",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/CoigiDay.cs3",
+    "fileSize": 82173,
+    "version": 6,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=coigiday.xyz&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-3668cf9ba163c71f4ce1cbb06f5d2d2342e69b6fa06207823a97bae6bfbb75c9"
+  },
+  {
+    "internalName": "Danet",
+    "name": "Danet",
+    "description": "Xem phim từ nguồn Danet",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Danet.cs3",
+    "fileSize": 63286,
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=danet.vn&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-23536e7c32af14b0b98b58bff41447bef28938272acd85ccbc1d65e10b00c173"
+  },
+  {
+    "internalName": "DHMedia",
+    "name": "DHMedia",
+    "description": "Xem phim từ nguồn DHMedia",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/DHMedia.cs3",
+    "fileSize": 72411,
+    "version": 8,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dhmedia.top&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-b1b820b328e6635447fcbd885d28691bf4ff760d32a40595edfd15758c84d7dd"
+  },
+  {
+    "internalName": "Dramaora",
+    "name": "Dramaora",
+    "description": "Xem phim từ nguồn Dramaora",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Dramaora.cs3",
+    "fileSize": 64621,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=vi.dramaora.tv&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-99036df27535c75b55834f9ed7c931ae0cf642d0c9f898784c268ee8ea145348"
+  },
+  {
+    "internalName": "Film4K",
+    "name": "Film4K",
+    "description": "Xem phim từ nguồn Film4K",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Film4K.cs3",
+    "fileSize": 134633,
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-6aa1a3cc1ce3c1469685ab48b7e9b290413a1a3083fd239197b1347046e1a388"
+  },
+  {
+    "internalName": "FourKHDHub",
+    "name": "FourKHDHub",
+    "description": "Xem phim từ nguồn FourKHDHub",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/FourKHDHub.cs3",
+    "fileSize": 163682,
+    "version": 46,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=4khdhub.dad&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-0c0e1e8306b9447a0d5131a3d497d262b00849bc77dec00dce491cbc6e2b7c4a"
+  },
+  {
+    "internalName": "FshareProvider",
+    "name": "FshareProvider",
+    "description": "Xem phim từ nguồn FshareProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/FshareProvider.cs3",
+    "fileSize": 176879,
+    "version": 35,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fshare.vn&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries",
+      "Others"
+    ],
+    "fileHash": "sha256-2d30c914d5d105040890193a8c44f2e980b6a8ae184c76e493d507804af43f9f"
+  },
+  {
+    "internalName": "FshareTV",
+    "name": "FshareTV",
+    "description": "Xem phim từ nguồn FshareTV",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/FshareTV.cs3",
+    "fileSize": 69375,
+    "version": 6,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fsharetv.com&sz=128",
+    "tvTypes": [
+      "Movie"
+    ],
+    "fileHash": "sha256-39ee3b4004183c37dfa2c553b72aac9d9e1377f847b5f6ee529ac8ab77138aba"
+  },
+  {
+    "internalName": "GamomePhim",
+    "name": "GamomePhim",
+    "description": "Xem phim từ nguồn GamomePhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/GamomePhim.cs3",
+    "fileSize": 59055,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=gamomephim.com&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-fcf99aaa4dd92061a4328b9c5e90a9dddf4f27265af2d8c1cdfd2c468aa96257"
+  },
+  {
+    "internalName": "HDhub4u",
+    "name": "HDhub4u",
+    "description": "Xem phim từ nguồn HDhub4u",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/HDhub4u.cs3",
+    "fileSize": 180326,
+    "version": 62,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-63fb5ab28171f20c87979b10e5a803bd3b86f6bcca51027192eeca652809bf41"
+  },
+  {
+    "internalName": "HDVNN",
+    "name": "HDVNN",
+    "description": "Xem phim từ nguồn HDVNN",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/HDVNN.cs3",
+    "fileSize": 73571,
+    "version": 11,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdvnn.net&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-0753980ea983f91d24ce31b0def273f570ab5f9d9c0b03883d5829f66e81ca24"
+  },
+  {
+    "internalName": "HHHTQ",
+    "name": "HHHTQ",
+    "description": "Xem phim từ nguồn HHHTQ",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/HHHTQ.cs3",
+    "fileSize": 89998,
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-aa891ab7f314f2291f46f0837642d626d69ed76afc4a78f80bb3ee470108e511"
+  },
+  {
+    "internalName": "HHPanda",
+    "name": "HHPanda",
+    "description": "Xem phim từ nguồn HHPanda",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/HHPanda.cs3",
+    "fileSize": 82241,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hhpanda.me&sz=128",
+    "tvTypes": [
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-dddf61bdaceb815193e9447838081932593fdb5a4b7b7a6ab1e7b37299344c0d"
+  },
+  {
+    "internalName": "HoatHinh3D",
+    "name": "HoatHinh3D",
+    "description": "Xem hoạt hình từ nguồn HoatHinh3D",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/HoatHinh3D.cs3",
+    "fileSize": 76946,
+    "version": 11,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hoathinh3d.ad&sz=128",
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "fileHash": "sha256-21615eb7acf8b6ed529ecfbc7f9fb7aaf974b89cf56f3c6deef6b2a3c2929148"
+  },
+  {
+    "internalName": "IPTVProvider",
+    "name": "IPTVProvider",
+    "description": "Xem phim từ nguồn IPTVProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/IPTVProvider.cs3",
+    "fileSize": 32311,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "fileHash": "sha256-8760295a88dd29011add8fa04e542209412100631dee948c18559e9e1acc565a"
+  },
+  {
+    "internalName": "KhoPhim",
+    "name": "KhoPhim",
+    "description": "Xem phim từ nguồn KhoPhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/KhoPhim.cs3",
+    "fileSize": 60970,
+    "version": 8,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-64a47494818b0d349aa7cd61e12fb39c993648abc34b5a13b26fbc155ce07681"
+  },
+  {
+    "internalName": "KKPhimProvider",
+    "name": "KKPhimProvider",
+    "description": "Xem phim từ nguồn KKPhimProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/KKPhimProvider.cs3",
+    "fileSize": 246631,
+    "version": 17,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kkphim.vip&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-b4f148ceeccb0db19e97d5df51d3561463836936fea53167e8dabab036d70a45"
+  },
+  {
+    "internalName": "LangLangSon",
+    "name": "LangLangSon",
+    "description": "Xem phim từ nguồn LangLangSon",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/LangLangSon.cs3",
+    "fileSize": 76114,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=langlangson.xyz&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-9514c8400b79d5d5afff24e6172c8c7e1d6940160ab6b3b65ac8e503c2e30d5b"
+  },
+  {
+    "internalName": "LauPhimHay",
+    "name": "LauPhimHay",
+    "description": "Xem phim từ nguồn LauPhimHay",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/LauPhimHay.cs3",
+    "fileSize": 86145,
+    "version": 13,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=lauphimhay.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-84a405d540c6bc0045af1d35fb7ccd65851b4fff77c1842e2d4ad9f044b99a81"
+  },
+  {
+    "internalName": "MonPlayerProvider",
+    "name": "MonPlayerProvider",
+    "description": "Xem phim từ nguồn MonPlayerProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/MonPlayerProvider.cs3",
+    "fileSize": 55806,
+    "version": 9,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live",
+      "Others"
+    ],
+    "fileHash": "sha256-699544b1db14f2eb5e2bec9612a9c0ec9edde55c63ca140472bd27f9c55a60b5"
+  },
+  {
+    "internalName": "Movy",
+    "name": "Movy",
+    "description": "Xem phim từ nguồn Movy",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Movy.cs3",
+    "fileSize": 68946,
+    "version": 4,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-b62c8d97bbde834ceef22440c0c3be1f87b09a5c441025d7694c5e3f7b3beb84"
+  },
+  {
+    "internalName": "NartoDrama",
+    "name": "NartoDrama",
+    "description": "Xem phim từ nguồn NartoDrama",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/NartoDrama.cs3",
+    "fileSize": 82852,
+    "version": 13,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=narto-drama.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-e8ab2e9cdfd65f493cfdc1573d5111530274a6a8f5d0bd30ff469ddaed967021"
+  },
+  {
+    "internalName": "NetAnime",
+    "name": "NetAnime",
+    "description": "Xem anime từ nguồn NetAnime",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/NetAnime.cs3",
+    "fileSize": 76121,
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=netanime.tv&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "fileHash": "sha256-c43404a937e396e772e151cb118552cb117db0104fdcb1537098b476a116a295"
+  },
+  {
+    "internalName": "NetShort",
+    "name": "NetShort",
+    "description": "Xem phim từ nguồn NetShort",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/NetShort.cs3",
+    "fileSize": 74873,
+    "version": 6,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=netshort.com&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-828000aff4d85e2cf63b2c9da13278d4ba16c6fe8f25ad7506e9e29db4a20640"
+  },
+  {
+    "internalName": "NguonCProvider",
+    "name": "NguonCProvider",
+    "description": "Xem phim từ nguồn NguonCProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/NguonCProvider.cs3",
+    "fileSize": 248745,
+    "version": 28,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-687e2c11212ff8ea92ddc7bddec8ac9e1dd65b772dc351256909e1bd3fdca54c"
+  },
+  {
+    "internalName": "Onflix",
+    "name": "Onflix",
+    "description": "Xem phim từ nguồn Onflix",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Onflix.cs3",
+    "fileSize": 89990,
+    "version": 16,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=onflix.lat&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-a8b05f6a381671b33a3ba6a145f6e908e0dcb5fd2baa8d53b30826929d794ad8"
+  },
+  {
+    "internalName": "Phim500",
+    "name": "Phim500",
+    "description": "Xem phim từ nguồn Phim500",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Phim500.cs3",
+    "fileSize": 73268,
+    "version": 8,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=500phim.net&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-aeda7dd292836d846962f9ecb9771d927402e0e542bef9701a9aee7bd2a077e7"
+  },
+  {
+    "internalName": "PhimBom",
+    "name": "PhimBom",
+    "description": "Xem phim từ nguồn PhimBom",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimBom.cs3",
+    "fileSize": 62419,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimbom.us&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-088143f22d00890ac4f3979214bec4e090a2b46cf9c2d65df3d1c77513b380ff"
+  },
+  {
+    "internalName": "PhimDinhCao",
+    "name": "PhimDinhCao",
+    "description": "Xem phim từ nguồn PhimDinhCao",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimDinhCao.cs3",
+    "fileSize": 80317,
+    "version": 22,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-f4edbc8fa7ddba8f1e6ca9c7b67a206504795dc837ffaeab8ccb90d982e6b4a1"
+  },
+  {
+    "internalName": "PhimHDC",
+    "name": "PhimHDC",
+    "description": "Xem phim từ nguồn PhimHDC",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimHDC.cs3",
+    "fileSize": 161799,
+    "version": 42,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimhdc.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-950b92a25f21ada3302b74abf129ce2649ad11a1ad1be1d2f07a89859fdfb99d"
+  },
+  {
+    "internalName": "PhimLongTiengProvider",
+    "name": "PhimLongTiengProvider",
+    "description": "Xem phim từ nguồn PhimLongTiengProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimLongTiengProvider.cs3",
+    "fileSize": 228608,
+    "version": 21,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimlongtieng.link&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-72504b4791e56c8d251e470c9b00e554f5b4df3a85ca1a8b8462473d04ce0cb3"
+  },
+  {
+    "internalName": "PhimNgan",
+    "name": "PhimNgan",
+    "description": "Xem phim từ nguồn PhimNgan",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimNgan.cs3",
+    "fileSize": 73704,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimngan.net&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-17341a640659e9e7e1ea4b7be8b5d13e8710453ca75e8e97b03d4e7019bdd1f3"
+  },
+  {
+    "internalName": "PhimSea",
+    "name": "PhimSea",
+    "description": "Xem phim từ nguồn PhimSea",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/PhimSea.cs3",
+    "fileSize": 69657,
+    "version": 11,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimsea.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-4bd7e3ad5c0c0beb491d967d56ca5b12f886844771be2df5dfb994194facae5a"
+  },
+  {
+    "internalName": "Piratexplay",
+    "name": "Piratexplay",
+    "description": "Xem phim từ nguồn Piratexplay",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Piratexplay.cs3",
+    "fileSize": 150696,
+    "version": 6,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-6efb052fef611ba8bf3265e12c5cbd60fa408fb2c3f6eb8846c65d686eda21e5"
+  },
+  {
+    "internalName": "RidoMovies",
+    "name": "RidoMovies",
+    "description": "Xem phim từ nguồn RidoMovies",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/RidoMovies.cs3",
+    "fileSize": 116890,
+    "version": 10,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ridomovies.su&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-ccc2953b524bc6716313ab7578f50089fa9d96c6a080f364e2f852f0065ef713"
+  },
+  {
+    "internalName": "RoPhim",
+    "name": "RoPhim",
+    "description": "Xem phim từ nguồn RoPhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/RoPhim.cs3",
+    "fileSize": 71934,
+    "version": 12,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.bar&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-25df90e3f9a1ddd4275bc1f6a9c8b5d1a3b0c77cb2397c130934a4c704350e00"
+  },
+  {
+    "internalName": "RoPhimSoy",
+    "name": "RoPhimSoy",
+    "description": "Xem phim từ nguồn RoPhimSoy",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/RoPhimSoy.cs3",
+    "fileSize": 74816,
+    "version": 13,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.at&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-649630142ec85eadac35bbe3ed9e0fa11d54d26e9690c165b1716ba8d1037795"
+  },
+  {
+    "internalName": "ShortFlix",
+    "name": "ShortFlix",
+    "description": "Xem phim từ nguồn ShortFlix",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ShortFlix.cs3",
+    "fileSize": 62430,
+    "version": 6,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=shortflix.net&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-8efe94510b05d0dabdfcbfe3194160f23d32657598ec796e2174d51bd618161b"
+  },
+  {
+    "internalName": "Sieutamphim",
+    "name": "Sieutamphim",
+    "description": "Xem phim từ nguồn Sieutamphim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Sieutamphim.cs3",
+    "fileSize": 75933,
+    "version": 12,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sieutamphim.fun&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-819b8f964fb5ab89e6bb1de8b5294c341f47257a230bc70c1b8d416c33f48d07"
+  },
+  {
+    "internalName": "StremioProvider",
+    "name": "StremioProvider",
+    "description": "Xem phim từ nguồn StremioProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/StremioProvider.cs3",
+    "fileSize": 131077,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries",
+      "Others"
+    ],
+    "fileHash": "sha256-5d7c4d6f65b974f82d2edf454b3343d309b1dc04b627cb9e519beff66799d7a7"
+  },
+  {
+    "internalName": "TheShortFilmShow",
+    "name": "TheShortFilmShow",
+    "description": "Xem phim từ nguồn TheShortFilmShow",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/TheShortFilmShow.cs3",
+    "fileSize": 61118,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=theshortfilmshow.com&sz=128",
+    "tvTypes": [
+      "Movie"
+    ],
+    "fileHash": "sha256-999d7f1dda37bf3978cdcd0e5e10ab478de7f6166c31d6f1fe20b9b7ee6821e6"
+  },
+  {
+    "internalName": "TopCartoons",
+    "name": "TopCartoons",
+    "description": "Xem hoạt hình từ nguồn TopCartoons",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/TopCartoons.cs3",
+    "fileSize": 58025,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=topcartoons.tv&sz=128",
+    "tvTypes": [
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-41e4afd3158f1b6d91fea752df48879383b3087bfe0f2839c4855bfb4e4323b4"
+  },
+  {
+    "internalName": "TorraStream",
+    "name": "TorraStream",
+    "description": "Xem phim từ nguồn TorraStream",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/TorraStream.cs3",
+    "fileSize": 354343,
+    "version": 103,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-a08d83ab2dce8caff02737ec867198a28291627ce6cd712d44d0a6402ab5def4"
+  },
+  {
+    "internalName": "TruyenHH3D",
+    "name": "TruyenHH3D",
+    "description": "Xem phim từ nguồn TruyenHH3D",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/TruyenHH3D.cs3",
+    "fileSize": 64013,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=truyenhh3d.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-f913e8a64e1cc127b5c1f385262402de52c3ca3c15d29003a0a4f0fafbaeff85"
+  },
+  {
+    "internalName": "TuTienTV",
+    "name": "TuTienTV",
+    "description": "Xem phim từ nguồn TuTienTV",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/TuTienTV.cs3",
+    "fileSize": 61258,
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tutien.com.vn&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-08aad0c6d71b38926c7f6dfbb934733f6551a7844662df6f08d727e6047f4af1"
+  },
+  {
+    "internalName": "UHDmoviesProvider",
+    "name": "UHDmoviesProvider",
+    "description": "Xem phim từ nguồn UHDmoviesProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/UHDmoviesProvider.cs3",
+    "fileSize": 151477,
+    "version": 50,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-01bdd71d4c1504f9c83a140d206d85786e701bef6d51cc6649055c98b8421be5"
+  },
+  {
+    "internalName": "ViCDN",
+    "name": "ViCDN",
+    "description": "Xem phim từ nguồn ViCDN",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ViCDN.cs3",
+    "fileSize": 61053,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=vicdn.cc&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-c221bda23c656d5774125e50e0f04538085dfe7d8c9fe4fef50fef4b393b5083"
+  },
+  {
+    "internalName": "ViStreamProvider",
+    "name": "ViStreamProvider",
+    "description": "Xem phim từ nguồn ViStreamProvider",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/ViStreamProvider.cs3",
+    "fileSize": 312346,
+    "version": 35,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-2f83a4ffacc087efe993e2719d9e6e2f187bc6289b1ffd3e3e35f6928ed8337a"
+  },
+  {
+    "internalName": "Vn2c",
+    "name": "Vn2c",
+    "description": "Xem phim từ nguồn Vn2c",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Vn2c.cs3",
+    "fileSize": 71017,
+    "version": 10,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=vn2c.my&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-ad43aceca8e97f5dfbf498028d17775673be5c0b880aac63894967b2c7390efc"
+  },
+  {
+    "internalName": "VSMOV",
+    "name": "VSMOV",
+    "description": "Xem phim từ nguồn VSMOV",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/VSMOV.cs3",
+    "fileSize": 76822,
+    "version": 18,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=vsmov.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-53e871ea1201d68eef108d17686f722b67581247625666b9e06233f588aaa54e"
+  },
+  {
+    "internalName": "VuTruPhim",
+    "name": "VuTruPhim",
+    "description": "Xem phim từ nguồn VuTruPhim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/VuTruPhim.cs3",
+    "fileSize": 77299,
+    "version": 7,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-1935534599d5be6874de35eb5851798cd93261ef1c46e3e90e4e3ef3d3db0054"
+  },
+  {
+    "internalName": "Xem20",
+    "name": "Xem20",
+    "description": "Xem phim từ nguồn Xem20",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Xem20.cs3",
+    "fileSize": 110306,
+    "version": 30,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=xem20.net&sz=128",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-fce5db010979bafdb971d52564a22db1af8efc54001187a3b48f3e0fff4d7c58"
+  },
+  {
+    "internalName": "Yanhh3d",
+    "name": "Yanhh3d",
+    "description": "Xem hoạt hình từ nguồn Yanhh3d",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Yanhh3d.cs3",
+    "fileSize": 83708,
+    "version": 39,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yanhh3d.net&sz=128",
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "fileHash": "sha256-286483cd436d0ad617ab9582fdef86dda533cf770629d8b30815f3f3f981fc61"
+  },
+  {
+    "internalName": "YiniTV",
+    "name": "YiniTV",
+    "description": "Xem phim từ nguồn YiniTV",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/YiniTV.cs3",
+    "fileSize": 67460,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yini.tv&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-59bbeb274f721c73cc118b868fcce4c2b7b017038b75126ac9c7c346b0b73714"
+  },
+  {
+    "internalName": "YTS",
+    "name": "YTS",
+    "description": "Xem phim từ nguồn YTS",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/YTS.cs3",
+    "fileSize": 103462,
+    "version": 12,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Movie"
+    ],
+    "fileHash": "sha256-b13c76351f27b500349d3c90f11ffe45b7c61a96b1427aca67292cd6f927a7b0"
+  },
+  {
+    "internalName": "YumeiAnime",
+    "name": "YumeiAnime",
+    "description": "Xem anime từ nguồn YumeiAnime",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/YumeiAnime.cs3",
+    "fileSize": 65133,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yumei-anime.com&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-9464c54e982cd210b37f130a2512cfdc27406c0d874c49a75ea77cc6e5fe4d41"
+  },
+  {
+    "internalName": "Zophim",
+    "name": "Zophim",
+    "description": "Xem phim từ nguồn Zophim",
+    "authors": [
+      "@Qnhouu"
+    ],
+    "repositoryUrl": "https://github.com/qnhouu/qnhouu.github.io",
+    "url": "https://github.com/qnhouu/qnhouu.github.io/blob/main/Zophim.cs3",
+    "fileSize": 69123,
+    "version": 5,
+    "apiVersion": 1,
+    "status": 1,
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileHash": "sha256-6dc77e8514a4ab97a3a5e20b51540f1879e1b01c324b159f009d47ec4e7655ed"
+  }
+]
