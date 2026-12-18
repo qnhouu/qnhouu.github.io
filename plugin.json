@@ -1,0 +1,1142 @@
+[
+    {
+        "url": "https://cs.qnhouu.github.io/AnimeVietSubProvider.cs3",
+        "status": 1,
+        "version": 42,
+        "name": "AnimeVietSubProvider",
+        "internalName": "AnimeVietSubProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 67016,
+        "repositoryUrl": "https://cs.qnhouu.github.io/AnimeVietSubProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-a00913e562f37a707596c48a3de35d44dd626747064f01788d8dddcfa38ba4cb"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/BilibiliProvider.cs3",
+        "status": 1,
+        "version": 29,
+        "name": "BilibiliProvider",
+        "internalName": "BilibiliProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 98733,
+        "repositoryUrl": "https://cs.qnhouu.github.io/BilibiliProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-216a187c4b683a32dd4f399fa9c7b2602183db6e75899fcc47d1e2e7877c0a79"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/BluPhimProvider.cs3",
+        "status": 1,
+        "version": 16,
+        "name": "BluPhimProvider",
+        "internalName": "BluPhimProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 45781,
+        "repositoryUrl": "https://cs.qnhouu.github.io/BluPhimProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b8bbd6ed8fb64d4fcc9e2bb800e99f6bca0a177cbf31e06dab6c35d3bea68b03"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/BokepIndo.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "BokepIndo",
+        "internalName": "BokepIndo",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 28006,
+        "repositoryUrl": "https://cs.qnhouu.github.io/BokepIndo.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-a6d5530f0a3cf1552c2ae54d4f0ffc0c7dcf3d5a36a07bb1d428ef3b12ad8eb3"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/ByeDPI.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "ByeDPI",
+        "internalName": "ByeDPI",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 200735,
+        "repositoryUrl": "https://cs.qnhouu.github.io/ByeDPI.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b70e503ced1c044a868ca1bfbd89a3a23a15d45f30c7dd5829a4b75740cbee11"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/ClbPhimXuaProvider.cs3",
+        "status": 1,
+        "version": 61,
+        "name": "ClbPhimXuaProvider",
+        "internalName": "ClbPhimXuaProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 130476,
+        "repositoryUrl": "https://cs.qnhouu.github.io/ClbPhimXuaProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-8743f05b140758ccfc622ca1e5d3551b1989ffaf75ce3ac27184b7e2fe5c2fd2"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/CoigidayProvider.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "CoigidayProvider",
+        "internalName": "CoigidayProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 55164,
+        "repositoryUrl": "https://cs.qnhouu.github.io/CoigidayProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-883d5879a7d026eb9c112e9a7b5c7a8d51b79da8c28852ff30173f439ddfbd15"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/EpornerProvider.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "EpornerProvider",
+        "internalName": "EpornerProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 25955,
+        "repositoryUrl": "https://cs.qnhouu.github.io/EpornerProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-e9b6bdacfe85587732791149d3c47488f29484a19540d6b6a041ac9a40f45d9d"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Film4kProvider.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "Film4kProvider",
+        "internalName": "Film4kProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 44645,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Film4kProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-da72b5010254a1cf2b31e38211fc0ca5c6d6e6a368f21ece48e7f6892740dd0b"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/HentaiCity.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "HentaiCity",
+        "internalName": "HentaiCity",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 14955,
+        "repositoryUrl": "https://cs.qnhouu.github.io/HentaiCity.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-293d91d59b2b663742718e4fe8c67faed631861823e71d70da7e5e4197e29be4"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/HentaiHavenProvider.cs3",
+        "status": 1,
+        "version": 7,
+        "name": "HentaiHavenProvider",
+        "internalName": "HentaiHavenProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 38031,
+        "repositoryUrl": "https://cs.qnhouu.github.io/HentaiHavenProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-e5ccffefc3844d51b99d4653c46e18e811888c0bd25009450f486f097ab9ba93"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/HentaiZ.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "HentaiZ",
+        "internalName": "HentaiZ",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 23019,
+        "repositoryUrl": "https://cs.qnhouu.github.io/HentaiZ.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-d0d3a6fc505df945e525e51ea9f14a23958ec7c2731bac01cebdf3cdef5d31b0"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Heovl.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Heovl",
+        "internalName": "Heovl",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 26030,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Heovl.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-052e6f2462685736b6d9d95fbb25eb55a1151ff2bf3dbcbd302c061121b28c76"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/HhpandaProvider.cs3",
+        "status": 1,
+        "version": 15,
+        "name": "HhpandaProvider",
+        "internalName": "HhpandaProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 135494,
+        "repositoryUrl": "https://cs.qnhouu.github.io/HhpandaProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-0fd84c1d2a0ddb0c6d4437b8601c75b61ae6ed488bb7775e478bf0648861c43b"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Hoathinh3DProvider.cs3",
+        "status": 1,
+        "version": 63,
+        "name": "Hoathinh3DProvider",
+        "internalName": "Hoathinh3DProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 108454,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Hoathinh3DProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-208ee1b4338ee57eb19c1563bde20c7e6b0c1fb850cf5f241228db91c28e0790"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/HuangguoProvider.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "HuangguoProvider",
+        "internalName": "HuangguoProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 19826,
+        "repositoryUrl": "https://cs.qnhouu.github.io/HuangguoProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-46a6a9bbc6e75ff541379dd04c6d99d2823c872ffd43ad7ee23d52c4967ef9a6"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/JavHDProvider.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "JavHDProvider",
+        "internalName": "JavHDProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 25944,
+        "repositoryUrl": "https://cs.qnhouu.github.io/JavHDProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-1cf9152d1b9e1f6fccaffbc795fc87967ddc2eba28859702a5aabc1be611b59f"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/JavSubIdn.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "JavSubIdn",
+        "internalName": "JavSubIdn",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 19175,
+        "repositoryUrl": "https://cs.qnhouu.github.io/JavSubIdn.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-39ac5290d23d44c5f2b2392a060f46e2484063bc5438bf41d0f7a10f08e6c292"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/KingBokep.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "KingBokep",
+        "internalName": "KingBokep",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 13092,
+        "repositoryUrl": "https://cs.qnhouu.github.io/KingBokep.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-9108cf270ad3602af90af99d6b8de6de06ac991f3d8f4d7799624bd0486b2fe7"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/KkphimProvider.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "KkphimProvider",
+        "internalName": "KkphimProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 47419,
+        "repositoryUrl": "https://cs.qnhouu.github.io/KkphimProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b0c08211f60964e7cd5e11293d52aebcf95210c168c8c14983044f7e24df5dc7"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/MissAVProvider.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "MissAVProvider",
+        "internalName": "MissAVProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 27388,
+        "repositoryUrl": "https://cs.qnhouu.github.io/MissAVProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b2a587789f4d138ee487bc3ad11c8fceef0f14720ec25415dda27c889e5524b3"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/NetmirrorProvider.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "NetMirror",
+        "internalName": "NetMirror",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 790261,
+        "repositoryUrl": "https://cs.qnhouu.github.io/NetmirrorProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/NguoncProvider.cs3",
+        "status": 1,
+        "version": 27,
+        "name": "NguoncProvider",
+        "internalName": "NguoncProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 61367,
+        "repositoryUrl": "https://cs.qnhouu.github.io/NguoncProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b3dcda72a013495ba77e6b250d1255dd9b29db8e064f19e015d55c2c419c0f5f"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/OnflixProvider.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "OnflixProvider",
+        "internalName": "OnflixProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 70360,
+        "repositoryUrl": "https://cs.qnhouu.github.io/OnflixProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-3904f2d3d7c956674ee5dcf8b3e553d4d38bef674b05569733468483cf34e118"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/PerfectGirls.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "PerfectGirls",
+        "internalName": "PerfectGirls",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 17877,
+        "repositoryUrl": "https://cs.qnhouu.github.io/PerfectGirls.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-f4480e20788a79df9f4d3fa9859a6d26019e9055c597676afb37d7a228d36272"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/PhimHDCSProvider.cs3",
+        "status": 1,
+        "version": 22,
+        "name": "PhimHDCSProvider",
+        "internalName": "PhimHDCSProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 94214,
+        "repositoryUrl": "https://cs.qnhouu.github.io/PhimHDCSProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-6e1872479f41402f8c403b920de66a66620304b601f1bb8bed26ecc45c408846"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/PhimmoiChillProvider.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "PhimmoiChillProvider",
+        "internalName": "PhimmoiChillProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 25709,
+        "repositoryUrl": "https://cs.qnhouu.github.io/PhimmoiChillProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-bfd10b5ecffc91f91f2b99562ff953f9f9da26e680cde06c768d354505a1fc8a"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/PornDos.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "PornDos",
+        "internalName": "PornDos",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 15381,
+        "repositoryUrl": "https://cs.qnhouu.github.io/PornDos.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-7274ed360e09fe6f92e59c923539d2258c174ceb8b81ebcdcd3a55a9164d86f3"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Pornhub.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Pornhub",
+        "internalName": "Pornhub",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 11666,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Pornhub.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-02284da208a68d1b27c32be431def1bf04ccc7f67e6e8a1bfe16b37c444b1f8b"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/R34Video.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "R34Video",
+        "internalName": "R34Video",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 13931,
+        "repositoryUrl": "https://cs.qnhouu.github.io/R34Video.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-f06638e3ae27b2a61cf019899bdbcadf16ded59765a0beb5509e395e9ebca9f1"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Redtube.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Redtube",
+        "internalName": "Redtube",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 16383,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Redtube.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-2b375d5776ca68d66bb57968335d973f52a998178253f8082afe6ec27354e88c"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/SexsubProvider.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "SexsubProvider",
+        "internalName": "SexsubProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 40560,
+        "repositoryUrl": "https://cs.qnhouu.github.io/SexsubProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-271a94d690386f899389bf32d774f05db6d0eb7e359824d2e3d35e5f44a21bc9"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Sextb.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Sextb",
+        "internalName": "Sextb",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 16165,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Sextb.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-7c37228898448f57191f7be9ed146b32fe6cf94c9ae9519e3384fee2907593e4"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Sextop1Provider.cs3",
+        "status": 1,
+        "version": 18,
+        "name": "Sextop1Provider",
+        "internalName": "Sextop1Provider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 25735,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Sextop1Provider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b0aa37ea3d99988dc4798885022ba13e62e5c4044aaeabdb633616de50bb89ff"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/SexxTrungQuoc.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "SexxTrungQuoc",
+        "internalName": "SexxTrungQuoc",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 10201,
+        "repositoryUrl": "https://cs.qnhouu.github.io/SexxTrungQuoc.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-14936b8466e3b2a6a75cd204bca0323312d8f2f41a19c27da09dea0c25e5dd2e"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/SieuTamPhimExoProvider.cs3",
+        "status": 1,
+        "version": 20,
+        "name": "SieuTamPhimExoProvider",
+        "internalName": "SieuTamPhimExoProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 116759,
+        "repositoryUrl": "https://cs.qnhouu.github.io/SieuTamPhimExoProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-618e085f1b679565b9e6197a0986d202160af0419d7fac9d901dced3af5e0b89"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/StremioProvider.cs3",
+        "status": 1,
+        "version": 7,
+        "name": "StremioProvider",
+        "internalName": "StremioProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 131077,
+        "repositoryUrl": "https://cs.qnhouu.github.io/StremioProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-5d7c4d6f65b974f82d2edf454b3343d309b1dc04b627cb9e519beff66799d7a7"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/SupJav.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "SupJav",
+        "internalName": "SupJav",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 11337,
+        "repositoryUrl": "https://cs.qnhouu.github.io/SupJav.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-63a7d38a6e6e25a0f75c529ebebc43f3bd0755e394ab0396587976fc02888248"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/SyncProvider.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "SyncProvider",
+        "internalName": "SyncProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 42324,
+        "repositoryUrl": "https://cs.qnhouu.github.io/SyncProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-ef3e1f23ddb890018e6164c2bd42310c2ab9f6712ec5fd2a116212212ca8a01c"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/TuTienProvider.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "TuTienProvider",
+        "internalName": "TuTienProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 18875,
+        "repositoryUrl": "https://cs.qnhouu.github.io/TuTienProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-2e75e85c98a6504ae8711fc0516a7223badd42c6d902793b126ee6b7db8576e5"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Ultima.cs3",
+        "status": 1,
+        "version": 78,
+        "name": "Ultima",
+        "internalName": "Ultima",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "Repo này có chức năng tương tự 1-Sync",
+        "fileSize": 657818,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Ultima.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
+        "apiVersion": 1,
+        "fileHash": "sha256-bf17aeb8c8f268a256ad46e67ed929dc6d9a75a9c02aad0111455e07bab066f1"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/VeoHentai.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "VeoHentai",
+        "internalName": "VeoHentai",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 13600,
+        "repositoryUrl": "https://cs.qnhouu.github.io/VeoHentai.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-04916a8862daaf84a62682556f01e0965e40bc326a08aef4029fe4826e3fee3d"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Viet69Provider.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Viet69Provider",
+        "internalName": "Viet69Provider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 26773,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Viet69Provider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-e373c651a3385dd18258a94d6a80b3fc504b8fd9bdc1cd7629541375d4563d15"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/ViStreamProvider.cs3",
+        "status": 1,
+        "version": 35,
+        "name": "ViStreamProvider",
+        "internalName": "ViStreamProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 312346,
+        "repositoryUrl": "https://cs.qnhouu.github.io/ViStreamProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-2f83a4ffacc087efe993e2719d9e6e2f187bc6289b1ffd3e3e35f6928ed8337a"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/VlxxProvider.cs3",
+        "status": 1,
+        "version": 13,
+        "name": "VlxxProvider",
+        "internalName": "VlxxProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 53802,
+        "repositoryUrl": "https://cs.qnhouu.github.io/VlxxProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-9a5e6d795cc93713df702c2a63a2940695073ac5c2a5ffa599429bf805a56d75"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Vn2dProvider.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "Vn2dProvider",
+        "internalName": "Vn2dProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 37097,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Vn2dProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-3903969abb8764d8fcd09aa71da96c812d0d4ff1a535a4e9576010330ebb236e"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/VsmovProvider.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "VsmovProvider",
+        "internalName": "VsmovProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 46837,
+        "repositoryUrl": "https://cs.qnhouu.github.io/VsmovProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-dcaa76213e2ce89eac7eeeca2be15e66808b0c36d3d875e02e3e4d8dc789c4c5"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/WatchHentai.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "WatchHentai",
+        "internalName": "WatchHentai",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 15701,
+        "repositoryUrl": "https://cs.qnhouu.github.io/WatchHentai.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-982c0e4a17eb64a5428c48064567af8c0630947e455eca2a89f3f0589741c046"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/WowXXX.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "WowXXX",
+        "internalName": "WowXXX",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 12273,
+        "repositoryUrl": "https://cs.qnhouu.github.io/WowXXX.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-9da03fc5b08b8b31426df8f1bf73a5ad470e22315fcd3497336ec39e8b6face1"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Xem20Provider.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "Xem20Provider",
+        "internalName": "Xem20Provider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 46927,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Xem20Provider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-afa2adc71c30c1a264a7073567b9cf4868ac1897d7e7d7eb8e6cb4358bd37d0c"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Xhamster.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Xhamster",
+        "internalName": "Xhamster",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 30824,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Xhamster.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-ab5ea9be481f143828ddc308edd20c09f7f7f21343add43b4dc77cf0391703bb"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Xnhau.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Xnhau",
+        "internalName": "Xnhau",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 22535,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Xnhau.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-4dc2612449a5a24d9232b0f0d8864cd444a6f6cf8cf36ea4f38ec307e761cb8e"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Xnxx.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Xnxx",
+        "internalName": "Xnxx",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 26252,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Xnxx.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-f117041715d37023f871f26c0641413ea49b13c6b41039f010829bbe5394fa3f"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/XpornTo.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "XpornTo",
+        "internalName": "XpornTo",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 10297,
+        "repositoryUrl": "https://cs.qnhouu.github.io/XpornTo.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-e64d8f65e097244a8f608a9944bd9cb856ffa354fd7bb75aef6107d29b1e5111"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Xvideos.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Xvideos",
+        "internalName": "Xvideos",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 15618,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Xvideos.cs3",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-b9c31f89cec16ec2c42fb44eecd8c8b3691f6d4a3c0a283dc5be21a449eaab4e"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/Yanhh3DProvider.cs3",
+        "status": 1,
+        "version": 110,
+        "name": "Yanhh3DProvider",
+        "internalName": "Yanhh3DProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 91627,
+        "repositoryUrl": "https://cs.qnhouu.github.io/Yanhh3DProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-89dffd8b9fe0625eb3d33c8499845d7d89b577c0aef62ed8a069538a7669f84f"
+    },
+    {
+        "url": "https://cs.qnhouu.github.io/YoutubeProvider.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "YoutubeProvider",
+        "internalName": "YoutubeProvider",
+        "authors": [
+            "@Qnhouu"
+        ],
+        "description": "",
+        "fileSize": 36746,
+        "repositoryUrl": "https://cs.qnhouu.github.io/YoutubeProvider.cs3",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": null,
+        "apiVersion": 1,
+        "fileHash": "sha256-791b4d740ca52025f17af6bb3bff717c9f3a303467d023838397843eab28a76e"
+    }
+]
