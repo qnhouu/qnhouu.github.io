@@ -1,117 +1,65 @@
 [
     {
-        "iconUrl": "https://www.bilibili.tv/favicon.ico",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://animevietsub.vc&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 98733,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 125146,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
             "Anime",
-            "AnimeMovie"
+            "Cartoon",
+            "Movie"
         ],
-        "version": 29,
-        "internalName": "BilibiliProvider",
-        "description": "Bilibili TV Provider",
-        "url": "https://cs3.hopham.info/dl/BilibiliProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Bilibili"
+        "language": "vi",
+        "version": 70,
+        "internalName": "Animevietsub",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Animevietsub.cs3",
+        "name": "Animevietsub",
+        "fileHash": "sha256-9865327d8ceb1a781a35a12a2894421b06c4927ac6def55e0efcf24eb6de4705"
     },
     {
-        "iconUrl": "https://faphimtv.com/bluphim.ico",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://clbphimxua.com&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 45781,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 61925,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "Anime"
+            "AsianDrama"
         ],
-        "version": 16,
-        "internalName": "BluPhimProvider",
-        "description": "Phim lẻ/Phim bộ Faphim (faphimtv.com)",
-        "url": "https://cs3.hopham.info/dl/BluPhimProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "BluPhim"
+        "language": "vi",
+        "version": 10,
+        "internalName": "CLBPhimXua",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CLBPhimXua.cs3",
+        "name": "CLBPhimXua",
+        "fileHash": "sha256-782c9feed0dc53e6f172c17b4bf86b3e4deeea367cef56fb2a6d804b7093df5c"
     },
     {
-        "iconUrl": "https://clbphimxua.com/wp-content/uploads/2023/06/cropped-clbpx-32x32.png",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.coigiday.xyz&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 130476,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 82173,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Movie"
         ],
-        "version": 61,
-        "internalName": "ClbPhimXuaProvider",
-        "description": "CLB Phim Xưa Provider",
-        "url": "https://cs3.hopham.info/dl/ClbPhimXuaProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "ClbPhimXua"
-    },
-    {
-        "iconUrl": "https://www.coigiday.xyz/favicon.ico",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 55164,
-        "status": 1,
-        "authors": [
-            "dmin"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
+        "language": "vi",
         "version": 6,
-        "internalName": "CoigidayProvider",
-        "description": "CoiGiDay - phim ngan (coigiday.xyz)",
-        "url": "https://cs3.hopham.info/dl/CoigidayProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Coigiday"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=eporner.com&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 25955,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 6,
-        "internalName": "EpornerProvider",
-        "description": "Eporner Provider - eporner.com (AI source-of-truth, real durations, direct mp4)",
-        "url": "https://cs3.hopham.info/dl/EpornerProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Eporner"
-    },
-    {
-        "iconUrl": "https://fiml4k.fun/apple-touch-icon.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 44645,
-        "status": 1,
-        "authors": [
-            "dmin"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 11,
-        "internalName": "Film4kProvider",
-        "description": "Film4k - Phim 4K/1080p Vietsub (fiml4k.fun)",
-        "url": "https://cs3.hopham.info/dl/Film4kProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Film4k"
+        "internalName": "CoigiDay",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CoigiDay.cs3",
+        "name": "CoigiDay",
+        "fileHash": "sha256-3668cf9ba163c71f4ce1cbb06f5d2d2342e69b6fa06207823a97bae6bfbb75c9"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
@@ -135,247 +83,256 @@
         "fileHash": "sha256-8f9d9d83c307cfffd0a5fbb1e1dd6b1df1acf20e26501e4dbeda18f75bd5c91e"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hentaihaven.xxx&sz=%size%",
+        "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 38031,
+        "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+        "fileSize": 790261,
         "status": 1,
         "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 7,
-        "internalName": "HentaiHavenProvider",
-        "description": "HentaiHaven Provider - hentaihaven.xxx (CMS API + Octopus HLS)",
-        "url": "https://cs3.hopham.info/dl/HentaiHavenProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "HentaiHaven"
-    },
-    {
-        "iconUrl": "https://hhpanda.st/wp-content/uploads/2024/10/logo.webp",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 135494,
-        "status": 1,
-        "authors": [
-            "dmin"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie"
-        ],
-        "version": 15,
-        "internalName": "HhpandaProvider",
-        "description": "HHPanda Provider",
-        "url": "https://cs3.hopham.info/dl/HhpandaProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Hhpanda"
-    },
-    {
-        "iconUrl": "https://hoathinh3d.im/wp-content/uploads/2023/09/favicon.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 108454,
-        "status": 1,
-        "authors": [
-            "dmin"
-        ],
-        "tvTypes": [
-            "Anime",
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 63,
-        "internalName": "Hoathinh3DProvider",
-        "description": "Hoathinh3D Provider",
-        "url": "https://cs3.hopham.info/dl/Hoathinh3DProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Hoathinh3D"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=huangguo.video&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 19826,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 3,
-        "internalName": "HuangguoProvider",
-        "description": "Huangguo Provider - huangguo.video (AI adult short drama, HLS AES-128)",
-        "url": "https://cs3.hopham.info/dl/HuangguoProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Huangguo"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=javhdz.today&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 25944,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 9,
-        "internalName": "JavHDProvider",
-        "description": "JavHD Provider",
-        "url": "https://cs3.hopham.info/dl/JavHDProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "JavHD"
-    },
-    {
-        "iconUrl": "https://kkphim1.com/assets/img/favicon.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 47419,
-        "status": 1,
-        "authors": [
-            "dmin"
+            "Eclipsia"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 9,
-        "internalName": "KkphimProvider",
-        "description": "KKPhim Provider",
-        "url": "https://cs3.hopham.info/dl/KkphimProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "KKPhim"
-    },
-    {
-        "iconUrl": "https://missav.media/img/favicon.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 27388,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 4,
-        "internalName": "MissAVProvider",
-        "description": "MissAV Provider",
-        "url": "https://cs3.hopham.info/dl/MissAVProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "MissAV"
-    },
-    {
-        "iconUrl": "https://phim.nguonc.com/public/images/Logo/tv.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 61367,
-        "status": 1,
-        "authors": [
-            "dmin"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 27,
-        "internalName": "NguoncProvider",
-        "description": "Nguonc.com Provider",
-        "url": "https://cs3.hopham.info/dl/NguoncProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Nguonc"
-    },
-    {
-        "iconUrl": "https://onflix.lat/app/asset/logo.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 70360,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
+        "language": "en",
         "version": 10,
-        "internalName": "OnflixProvider",
-        "description": "Onflix - Kho phim Vietsub/Thuyết minh chất lượng cao (onflix.lat)",
-        "url": "https://cs3.hopham.info/dl/OnflixProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Onflix"
+        "internalName": "NetMirror",
+        "description": "Netflix, Prime Video, Disney+ & more",
+        "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
+        "name": "NetMirror",
+        "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e"
     },
     {
-        "iconUrl": "https://phimhdcss.com/storage/images/logos-xemphimhdc.png",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://onflix.lat&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 94214,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 89990,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries",
             "Anime"
         ],
-        "version": 22,
-        "internalName": "PhimHDCSProvider",
-        "description": "PhimHDCS Provider",
-        "url": "https://cs3.hopham.info/dl/PhimHDCSProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "PhimHDCS"
+        "language": "vi",
+        "version": 16,
+        "internalName": "Onflix",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Onflix.cs3",
+        "name": "Onflix",
+        "fileHash": "sha256-a8b05f6a381671b33a3ba6a145f6e908e0dcb5fd2baa8d53b30826929d794ad8"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=sexsub.bet&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=500phim.net&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 40560,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 79158,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
-            "NSFW"
+            "Movie",
+            "TvSeries",
+            "AsianDrama"
         ],
-        "version": 17,
-        "internalName": "SexsubProvider",
-        "description": "Sexsub Provider - sexsub.bet (WebView + get_player API)",
-        "url": "https://cs3.hopham.info/dl/SexsubProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Sexsub"
+        "language": "vi",
+        "version": 9,
+        "internalName": "Phim500",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Phim500.cs3",
+        "name": "Phim500",
+        "fileHash": "sha256-8e7077e2b0227e478fbabcd68f9622baa09cdba00b1aaaef8ffe06635012ce2f"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=sextop1.cv&sz=%size%",
+        "iconUrl": "https://phimai.online/icon-maskable-512.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 25735,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 105152,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
-            "NSFW"
-        ],
-        "version": 18,
-        "internalName": "Sextop1Provider",
-        "description": "Sextop1 Provider - layout mới 2026 (videocard + embed streamxx)",
-        "url": "https://cs3.hopham.info/dl/Sextop1Provider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Sextop1"
-    },
-    {
-        "iconUrl": "https://www.sieutamphim.top/wp-content/themes/sieutamphim/assets/logo.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 116759,
-        "status": 1,
-        "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
+            "Movie",
+            "TvSeries",
             "Anime",
-            "AnimeMovie"
+            "AsianDrama"
         ],
-        "version": 20,
-        "internalName": "SieuTamPhimExoProvider",
-        "description": "SieuTamPhim (sieutamphim.top) - ExoPlayer/Abyss/Filemoon",
-        "url": "https://cs3.hopham.info/dl/SieuTamPhimExoProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "SieuTamPhim Exo"
+        "language": "vi",
+        "version": 2,
+        "internalName": "PhimAI",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimAI.cs3",
+        "name": "PhimAI",
+        "fileHash": "sha256-14b4f29974ad521ddc636a1c5e8fe129f67343e64c9a4e430be7e9194e4087f0"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimbom.us&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 62419,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Anime",
+            "TvSeries",
+            "AsianDrama"
+        ],
+        "language": "vi",
+        "version": 5,
+        "internalName": "PhimBom",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimBom.cs3",
+        "name": "PhimBom",
+        "fileHash": "sha256-088143f22d00890ac4f3979214bec4e090a2b46cf9c2d65df3d1c77513b380ff"
+    },
+    {
+        "iconUrl": "https://www.1phim22.com/favicon.ico",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 83335,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "language": "vi",
+        "version": 23,
+        "internalName": "PhimDinhCao",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimDinhCao.cs3",
+        "name": "PhimDinhCao",
+        "fileHash": "sha256-88e05e58c6527d7af57bc360fb21416517b7e0478cac2827c75a198c09cb17bf"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=phimhdcss.com&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 161799,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "language": "vi",
+        "version": 42,
+        "internalName": "PhimHDC",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimHDC.cs3",
+        "name": "PhimHDC",
+        "fileHash": "sha256-950b92a25f21ada3302b74abf129ce2649ad11a1ad1be1d2f07a89859fdfb99d"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 79075,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AsianDrama"
+        ],
+        "language": "vi",
+        "version": 8,
+        "internalName": "PhimNgan",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimNgan.cs3",
+        "name": "PhimNgan",
+        "fileHash": "sha256-f4c821493f447b3650e6a7f3914eb92eaedc7f41cc4f81c673e8d250e46c191e"
+    },
+    {
+        "iconUrl": "https://icons.duckduckgo.com/ip3/PhimSea.com.ico",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 71266,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Anime",
+            "TvSeries"
+        ],
+        "language": "vi",
+        "version": 12,
+        "internalName": "PhimSea",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimSea.cs3",
+        "name": "PhimSea",
+        "fileHash": "sha256-553f20d8137b516f14b6841de568aa641687b9226b2dc53a4b90b3ff64e2ce87"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://rophim.bar&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 71934,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "language": "vi",
+        "version": 12,
+        "internalName": "RoPhim",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/RoPhim.cs3",
+        "name": "RoPhim",
+        "fileHash": "sha256-25df90e3f9a1ddd4275bc1f6a9c8b5d1a3b0c77cb2397c130934a4c704350e00"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.sieutamphim.fun&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 75933,
+        "status": 1,
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AsianDrama",
+            "Cartoon"
+        ],
+        "language": "vi",
+        "version": 12,
+        "internalName": "Sieutamphim",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Sieutamphim.cs3",
+        "name": "Sieutamphim",
+        "fileHash": "sha256-819b8f964fb5ab89e6bb1de8b5294c341f47257a230bc70c1b8d416c33f48d07"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamboost.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
+        "fileSize": 310396,
+        "status": 1,
+        "authors": [
+            "Phisher98"
+        ],
+        "tvTypes": [
+            "All"
+        ],
+        "version": 3,
+        "internalName": "StreamBoost",
+        "description": "StreamBoost - tang toc tai link: multi-thread Range + HLS direct, do toc do trong Settings, kem CF solver",
+        "url": "https://cs3.hopham.info/dl/StreamBoost.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
+        "name": "StreamBoost"
     },
     {
         "iconUrl": "https://www.stremio.com/website/favicon.ico",
@@ -399,71 +356,23 @@
         "name": "StremioProvider"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.showbox.media/&size=256",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 435808,
-        "status": 1,
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Anime",
-            "Movie",
-            "Cartoon",
-            "AnimeMovie"
-        ],
-        "language": "en",
-        "version": 59,
-        "internalName": "SuperStream",
-        "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.)",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
-        "name": "SuperStream",
-        "fileHash": "sha256-b3693f00c352a8b131f5a6f33712c80f277ef66e180e4dfa167bd138155b87e7"
-    },
-    {
-        "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 511442,
-        "status": 1,
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "Movie",
-            "Torrent",
-            "AsianDrama",
-            "TvSeries",
-            "Anime"
-        ],
-        "language": "en",
-        "version": 105,
-        "internalName": "TorraStream",
-        "description": "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
-        "name": "TorraStream",
-        "fileHash": "sha256-f5b765256582b176c8147d72d3abf369afde1d12c12bc7eb0facad401bcbff3c"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=viet69.net&sz=%size%",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
         "apiVersion": 1,
         "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 26773,
-        "status": 1,
+        "fileSize": 657818,
+        "status": 2,
         "authors": [
-            "hopham"
+            "RowdyRushya",
+            "Phisher98"
         ],
         "tvTypes": [
-            "NSFW"
+            "All"
         ],
-        "version": 4,
-        "internalName": "Viet69Provider",
-        "description": "Viet69 Provider - viet69.net (NSFW, cd-vs player)",
-        "url": "https://cs3.hopham.info/dl/Viet69Provider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Viet69"
+        "version": 78,
+        "internalName": "Ultima",
+        "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
+        "url": "https://cs3.hopham.info/dl/Ultima.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
+        "name": "Ultima"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
@@ -487,78 +396,65 @@
         "name": "ViStreamProvider"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=vlxxsexvietsub.com&sz=%size%",
+        "iconUrl": "https://icons.duckduckgo.com/ip3/vsmov.com.ico",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 53802,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 80809,
         "status": 1,
         "authors": [
-            "hopham"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 13,
-        "internalName": "VlxxProvider",
-        "description": "Vlxx Provider - dfplayer + Abyss(playhydrax)",
-        "url": "https://cs3.hopham.info/dl/VlxxProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Vlxx"
-    },
-    {
-        "iconUrl": "https://vsmov.com/favicon-vsm.png",
-        "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 46837,
-        "status": 1,
-        "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
             "Movie",
+            "Anime",
             "TvSeries"
         ],
-        "version": 10,
-        "internalName": "VsmovProvider",
-        "description": "VSMOV - Nguon API Phim Mien Phi (vsmov.com)",
-        "url": "https://cs3.hopham.info/dl/VsmovProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Vsmov"
+        "language": "vi",
+        "version": 19,
+        "internalName": "VSMOV",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/VSMOV.cs3",
+        "name": "VSMOV",
+        "fileHash": "sha256-7db98acfc00aca9731b128af0dc4343242b3338aa63616d355e432b25dc77540"
     },
     {
-        "iconUrl": "https://xem20.net/favicon.ico",
+        "iconUrl": "https://xem20.net/storage/poster1/download.jpg",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 46927,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 110306,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "AsianDrama"
         ],
-        "version": 5,
-        "internalName": "Xem20Provider",
-        "description": "Xem20 - Phim thuyết minh vietsub (xem20.net, đăng nhập sẵn)",
-        "url": "https://cs3.hopham.info/dl/Xem20Provider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "Xem20"
+        "language": "vi",
+        "version": 30,
+        "internalName": "Xem20",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Xem20.cs3",
+        "name": "Xem20",
+        "fileHash": "sha256-fce5db010979bafdb971d52564a22db1af8efc54001187a3b48f3e0fff4d7c58"
     },
     {
-        "iconUrl": "https://yanhh3d.nl/storage/settings/August2024/YOoAwtlobLbwKhiFwRZv.png",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
         "apiVersion": 1,
-        "repositoryUrl": "https://cs3.hopham.info/repo?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "fileSize": 91627,
+        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+        "fileSize": 83365,
         "status": 1,
         "authors": [
-            "dmin"
+            "Sodium"
         ],
         "tvTypes": [
-            "Anime"
+            "Cartoon"
         ],
-        "version": 110,
-        "internalName": "Yanhh3DProvider",
-        "description": "Yanhh3D Provider",
-        "url": "https://cs3.hopham.info/dl/Yanhh3DProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ",
-        "name": "YanHH3D"
+        "language": "vi",
+        "version": 40,
+        "internalName": "Yanhh3d",
+        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Yanhh3d.cs3",
+        "name": "Yanhh3d",
+        "fileHash": "sha256-fbe4a1f9b067d40abc28b7155ba38837a199d5b8b01f418bdeb671103fe99194"
     },
     {
         "iconUrl": "https://www.youtube.com/s/desktop/f506bd45/img/favicon_32.png",
