@@ -2,11 +2,11 @@
     {
         "iconUrl": "https://raw.githubusercontent.com/google/material-design-icons/master/png/toggle/toggle_on/materialicons/24dp/2x/baseline_toggle_on_black_24dp.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
-        "fileSize": 252626,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "fileSize": 249268,
         "status": 1,
         "authors": [
-            "Sodium"
+            dmin"
         ],
         "tvTypes": [
             "Others"
@@ -15,9 +15,9 @@
         "version": 9,
         "internalName": "1DPI",
         "description": "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
-        "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/1DPI.cs3",
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
         "name": "1DPI",
-        "fileHash": "sha256-54816f315340b76f6490e41ac70b26d11c386797a4b3eb225cea3b15d8e88f87"
+        "fileHash": "sha256-808025163941403924662fe8b65b1e9b6c3ca1802e51193a1451e4ce9c202dfb"
     },
     {
         "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/1Home.png",
